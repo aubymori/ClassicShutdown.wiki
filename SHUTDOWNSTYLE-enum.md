@@ -1,4 +1,4 @@
-The `SHUTDOWNSTYLE` enum describes a shutdown style that is passed to the [DisplayShutdownDialog](DisplayShutdownDialog-function) function.
+The `SHUTDOWNSTYLE` enumeration describes a shutdown style that is passed to the [DisplayShutdownDialog](DisplayShutdownDialog-function) function.
 
 ## Definition
 
@@ -34,3 +34,5 @@ typedef enum _SHUTDOWNSTYLE
 `SDS_WINXP_GINA` - Use a shutdown dialog styled like Windows XP with the Welcome screen disabled.
 
 `SDS_WIN03_GINA` - Use a shutdown dialog styled like Windows Server 2003 or XP x64 with the Welcome screen disabled.
+
+`SDS_COUNT` - The count of values in the enumeration.
