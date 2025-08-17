@@ -40,4 +40,4 @@ The background color for the banner. Ignored if `fSolidBanner` is `FALSE`.
 
 ## Remarks
 
-If `hbmBrand` and `hbmBar` are supplied in [DisplayShutdownDialog](DisplayShutdownDialog-function), they are not deleted automatically. They must be deleted by the caller using DeleteObject.
+If `hbmBrand` and `hbmBar` are supplied to [DisplayShutdownDialog](DisplayShutdownDialog-function), they are not deleted automatically. They must be deleted by the caller using DeleteObject.
