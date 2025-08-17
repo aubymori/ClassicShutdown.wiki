@@ -35,4 +35,4 @@ Operations to display in the shutdown dialog. Ignored if `style` is `SDS_WINXP`.
 
 **Type**: [`PSHUTDOWNOPTIONS`](SHUTDOWNOPTIONS-structure)
 
-Options for the dialog. Ignored if `style` is not `SDS_WIN2K`, `SDS_WINXP_GINA`, or `SDS_WIN03_GINA`.
+A pointer to a structure containing options for the dialog. Ignored if `style` is not `SDS_WIN2K`, `SDS_WINXP_GINA`, or `SDS_WIN03_GINA`.
