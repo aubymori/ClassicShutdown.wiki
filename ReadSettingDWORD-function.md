@@ -1,4 +1,4 @@
-The `ReadSettingDWORD` function reads a user setting from the registry.
+The `ReadSettingDWORD` function reads a user DWORD setting from the registry.
 
 ```c
 HRESULT WINAPI ReadSettingDWORD(
