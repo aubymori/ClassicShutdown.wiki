@@ -29,7 +29,7 @@ Style of the shutdown dialog.
 
 **Type**: [`SHUTDOWNTYPE`](SHUTDOWNTYPE-enumeration)
 
-Operations to display in the shutdown dialog. Ignored if `style` is `SDS_WINXP`.
+Operations to display in the shutdown dialog. Ignored if `style` is `SDS_WINXP`. If this argument is `NULL`, the user's options will be read from registry instead.
 
 ### `pOptions`
 
