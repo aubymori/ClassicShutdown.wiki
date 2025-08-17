@@ -1,4 +1,4 @@
-The `WriteSettingDWORD` function writes a user setting to the registry.
+The `WriteSettingDWORD` function writes a user DWORD setting to the registry.
 
 ```c
 HRESULT WINAPI WriteSettingDWORD(
